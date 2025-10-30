@@ -1,0 +1,57 @@
+body {
+    background-color: #F7ECDE;
+    height: 100vh;
+}
+
+.home {
+
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    position: relative;
+    font-size: 50px;
+    margin: auto;
+
+}
+
+.CAR h1 {
+    position: absolute;
+    top: 50px;
+    left: 40%;
+
+    background-color: #FEC260;
+    height: 20px;
+    width: fit-content;
+    transition: all 0.5s;
+}
+
+
+.CAR :hover {
+    height: 45px;
+}
+
+.gradient-text {
+  text-align: center;
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 50px;
+  background: linear-gradient(
+    to right,
+    rgba(60, 165, 92, 1) 0%,
+    rgba(100, 150, 70, 1) 50%,
+    rgba(181, 172, 73, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.url-text {
+    word-break: break-all;
+    overflow-wrap: break-word;
+    display: inline-block;
+    max-width: 100%;
+}
+
+
+
